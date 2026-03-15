@@ -1,0 +1,325 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero-section d-flex align-items-center">
+    <div class="container">
+        <div class="row align-items-center">
+            
+            <div class="col-lg-7 order-2 order-lg-1 mt-5 mt-lg-0 pe-lg-5">
+                <span class="hero-subtitle">WELCOME TO MY WORLD</span>
+                
+                <h1 class="hero-title mt-3">
+                    Hi, I'm <span class="text-accent">Zaid Khan.</span><br>
+                    
+                </h1>
+                
+                <p class="hero-desc mt-4 text-muted">
+                    B.Tech ECE | Hardware & RF Research | IEEE Published Author
+                </p>
+                <p class="text-muted location-text"><i class="fas fa-location-dot me-2 text-accent"></i>New Delhi, India, 110025</p>
+                
+                <div class="row mt-5 pt-3">
+                    <div class="col-sm-6 mb-4 mb-sm-0">
+                        <span class="icon-label">FIND WITH ME</span>
+                        <div class="d-flex gap-3 mt-3">
+                            <a href="https://www.linkedin.com/in/zaid-khan-898183250/" class="soft-shadow-btn" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="mailto:dkhanzaid@gmail.com" class="soft-shadow-btn" title="Email"><i class="fas fa-envelope"></i></a>
+                            <a href="https://drive.google.com/drive/folders/1pU1lbA6KGHDTWMcfMLfLq2aZIdf-RYPJ" class="soft-shadow-btn" title="Portfolio"><i class="fas fa-globe"></i></a>
+                        </div>
+                    </div>
+                    
+                   
+                </div>
+            </div>
+
+            <div class="col-lg-5 order-1 order-lg-2 text-center text-lg-end pt-4 pt-lg-0">
+                <div class="hero-image-wrapper">
+                    <img src="{{ url_for('static', filename='profile.jpg') }}" alt="Zaid Khan" class="img-fluid hero-image">
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<div class="container py-5">
+    
+    <section id="education" class="mb-5">
+        <h2 class="section-title">Education</h2>
+        <div class="card custom-card">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-start flex-wrap">
+                    <div>
+                        <h3 class="card-title">Jamia Millia Islamia (A Central University)</h3>
+                        <p class="card-subtitle">Bachelor of Technology in Electronics and Communication Engineering (ECE)</p>
+                    </div>
+                    <div class="text-md-end">
+                        <span class="badge skill-badge rounded-pill mb-2">2022 - Present</span>
+                        <p class="mb-0 fw-bold">CGPA: 8.88/10</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="mb-5">
+
+        
+       
+        <h2 class="section-title">Experience  <a href="https://drive.google.com/drive/folders/1AOwn9cNA3axzl1ibIyiwBAZi5A-34VxF" target="_blank" class="text-accent text-decoration-none fw-bold d-inline-block mt-2 mb-1" style="transition: transform 0.3s ease;">
+                 <i class="fas fa-arrow-up-right-from-square ms-2"></i>
+         </a> </h2> 
+       
+
+        <div class="card custom-card">
+            <div class="card-body">
+                <h3 class="card-title">Research Intern</h3>
+                <p class="card-subtitle">IIIT Nagpur | Remote | Jan 2026 - Present</p>
+                <ul>
+                    <li>Performing TCAD-based device modeling and simulation using Silvaco ATLAS of GaN HEMT devices for high-power applications.</li>
+                    <li>Evaluating structure performance relationships by analyzing parameters such as threshold voltage, breakdown voltage, transconductance, on-resistance, drain current, high-frequency metrics, and reliability effects.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card custom-card">
+            <div class="card-body">
+                <h3 class="card-title">Research Intern (Programme for Undergraduate Research - PURE) <a href="https://drive.google.com/drive/folders/1mnoMz_6xOHKn_1VrhpL_eCXFz572pkFL" target="_blank" class="text-accent text-decoration-none fw-bold d-inline-block mt-2 mb-1" style="transition: transform 0.3s ease;">
+                 <i class="fas fa-arrow-up-right-from-square ms-2"></i>
+         </a>. </h3> 
+                <p class="card-subtitle">Sabanci University | Istanbul, Türkiye | Jul 2025 - Aug 2025</p>
+                <ul>
+                    <li>Selected as a Turkiye Burslari Scholar (Top 1% of 7,000+ applicants).</li>
+                    <li>Worked on Millimeter-Wave and Sub-Terahertz CMOS Circuits. Designed and simulated a Bandgap Reference (BGR) circuit using Cadence Virtuoso in 45 nm CMOS technology.</li>
+                    <li>Characterized vertical pnp device variants across 45 nm PDK (vpnp2, vpnp5, vpnp10) for their CTAT slopes.</li>
+                    <li>Integrated CTAT and PTAT characteristics to realize a temperature-independent voltage reference circuit achieving a simulated temperature coefficient (TC) of -0.063 ppm/°C.</li>
+                    <li>The work resulted in a first-author conference paper published on IEEE Xplore and received the Prof. Tahsin SAYA Best Paper Award at ELECO 2025.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card custom-card">
+            <div class="card-body">
+                <h3 class="card-title">Research Intern <a href="https://drive.google.com/drive/folders/1317oiOksy6qgDhMvhbaYR9xdfa8LlNrh" target="_blank" class="text-accent text-decoration-none fw-bold d-inline-block mt-2 mb-1" style="transition: transform 0.3s ease;">
+                 <i class="fas fa-arrow-up-right-from-square ms-2"></i>
+         </a>.</h3>
+                <p class="card-subtitle">Solid State Physics Laboratory (SSPL), DRDO - Govt. of India | New Delhi, India | Jul 2024 - Aug 2024</p>
+                <ul>
+                    <li>Designed and simulated a Ku-band 3 dB Branch-Line Hybrid Coupler on Rogers RO4003C substrate using Keysight ADS, targeting 12-18 GHz applications.</li>
+                    <li>Performed schematic- and EM-level simulations to analyze S-parameters, power-splitting behavior, and frequency response characteristics.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="publications" class="mb-5">
+        <h2 class="section-title">Publication</h2>
+        <div class="card custom-card publication-card">
+            <div class="card-body">
+                <h3 class="card-title fs-5 fw-bold mb-3">"A High-Precision Bandgap Reference with -0.063 ppm/°C Temperature Coefficient in a 45 nm CMOS Process"</h3>
+                <p class="mb-2"><strong>Authors:</strong> Z. Khan*, A. A. Oznan, A. Yelboga, and K. K. Tokgöz</p>
+                <p class="mb-2"><strong>Published in:</strong> Proceedings of the International Conference on Electrical and Electronics Engineering, ELECO 2025, Bursa, Türkiye (IEEE Xplore)</p>
+
+                <a href="https://ieeexplore.ieee.org/document/11329327" target="_blank" class="text-accent text-decoration-none fw-bold d-inline-block mt-2 mb-1" style="transition: transform 0.3s ease;">
+                    View on IEEE Xplore <i class="fas fa-arrow-up-right-from-square ms-2"></i>
+                </a>
+
+                <div class="alert alert-secondary py-2 mt-3 mb-0 border-0" style="background-color: transparent; padding-left: 0;" role="alert">
+                    <i class="fas fa-trophy me-2 text-accent"></i> <strong>Award:</strong> Prof. Tahsin SAYA Best Paper Award (*First Author)
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="mb-5">
+        <h2 class="section-title">Projects</h2>
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="card custom-card h-100">
+                    <div class="card-body">
+                        <h3 class="card-title fs-5">Smith Chart-Based RF Impedance Matching and Bandwidth Analysis</h3>
+                        <p class="card-subtitle text-accent mb-3"><i class="fas fa-wrench me-1"></i> Keysight ADS</p>
+                        <p class="card-text text-muted">Designed and analyzed single and multi-section LC impedance matching networks at 5 GHz using Smith Chart techniques, covering four topologies: 50 Ω source to complex load, complex source to 50 Ω load, complex source to complex load, and broadband low-Q matching networks. Analyzed S-parameters (S11, S33, S55, S77) characteristics, achieving simulated return loss down to ~-50 dB at the center frequency for narrowband designs, and demonstrated bandwidth enhancement using Q-circle analysis in multi-LC low-Q networks with a trade-off in peak return-loss depth.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="card custom-card h-100">
+                    <div class="card-body">
+                        <h3 class="card-title fs-5">Passive Component Modules for MMIC Design</h3>
+                        <p class="card-subtitle text-accent mb-3"><i class="fas fa-wrench me-1"></i> Keysight ADS</p>
+                        <p class="card-text text-muted">Designed and analyzed passive RF components for MMIC applications using Keysight ADS Momentum. Performed full-wave electromagnetic (EM) simulations to model parasitic effects and frequency response of microwave structures. Developed substrate stack-up models and conducted layout-based EM analysis for accurate extraction of passive device parameters. Derived equivalent circuit models capturing inductive, capacitive, and substrate parasitic effects for RF performance validation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="mb-5">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="card custom-card">
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6 mb-4">
+                        <h4 class="fs-6 text-muted text-uppercase">Programming Languages</h4>
+                        <div>
+                            <span class="badge skill-badge">C</span>
+                            <span class="badge skill-badge">C++</span>
+                            <span class="badge skill-badge">Verilog HDL</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <h4 class="fs-6 text-muted text-uppercase">Analog IC Design Tools</h4>
+                        <div>
+                            <span class="badge skill-badge">Cadence Virtuoso</span>
+                            <span class="badge skill-badge">HSPICE</span>
+                            <span class="badge skill-badge">MATLAB</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <h4 class="fs-6 text-muted text-uppercase">RF/EM Tools</h4>
+                        <div>
+                            <span class="badge skill-badge">Keysight ADS</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-4">
+                        <h4 class="fs-6 text-muted text-uppercase">Device Simulation</h4>
+                        <div>
+                            <span class="badge skill-badge">Silvaco ATLAS (TCAD)</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <hr class="my-4" style="border-color: #d1d9e6;">
+                
+                <div class="mb-4">
+                    <h4 class="fs-6 text-muted text-uppercase">Relevant Course Work</h4>
+                    <p class="text-secondary small">Analog Electronics, Electromagnetic Field Theory, Antenna and Wave Propagation, Communication Systems, Signals and Systems, Digital Signal Processing, Semiconductor Device Physics, Circuit Analysis</p>
+                </div>
+                <div>
+                    <h4 class="fs-6 text-muted text-uppercase">Additional Advanced Coursework (IIT-taught)</h4>
+                    <p class="text-secondary small mb-0">CMOS Digital VLSI Design, Microelectronics: Devices to Circuits, Semiconductor Devices, Digital Circuits, Digital Design with Verilog</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="workshops" class="mb-5">
+        <h2 class="section-title">Workshops and Academic Programs <a href="https://drive.google.com/drive/folders/1w5Y5yaMvSsrsTTBhznA0CIYoRvkYS2YQ" target="_blank" class="text-accent text-decoration-none fw-bold d-inline-block mt-2 mb-1" style="transition: transform 0.3s ease;">
+                     <i class="fas fa-arrow-up-right-from-square ms-2"></i>
+                </a> </h2>
+        <div class="card custom-card mb-3">
+            <div class="card-body">
+                <h3 class="card-title fs-5">Samsung Fellowship - India Semiconductor Workforce Development Program (ISWDP)</h3>
+                <p class="card-subtitle mb-2">Feb 2026</p>
+                <p class="card-text text-muted mb-0">Shortlisted for a competitive national training program led by IISc Bengaluru in collaboration with Samsung and Synopsys, focused on semiconductor device physics, TCAD-based device and process simulations and advanced topics including CMOS, RF, power devices, and reliability analysis.</p>
+            </div>
+        </div>
+        <div class="card custom-card mb-3">
+            <div class="card-body">
+                <h3 class="card-title fs-5">CeNSE Winter School, IISc Bengaluru</h3>
+                <p class="card-subtitle mb-2">December 2025</p>
+                <p class="card-text text-muted mb-0">Selected participant for the CeNSE Winter School on "Shaping the Future of Semiconductor Technology," organized by the Centre for Nano Science and Engineering (CeNSE), IISc Bengaluru.</p>
+            </div>
+        </div>
+        <div class="card custom-card">
+            <div class="card-body py-3">
+                <p class="card-text text-muted mb-0"><i class="fas fa-laptop-code me-2 text-accent"></i> Participated in the <strong>"VLSI SOC Design Using Verilog HDL"</strong> workshop, IIT Delhi.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="awards" class="mb-5">
+        <h2 class="section-title">Achievements & Awards  <a href="https://drive.google.com/drive/folders/1Ypg481prOtp2GYDg-q-owCDd72doqlUD" target="_blank" class="text-accent text-decoration-none fw-bold d-inline-block mt-2 mb-1" style="transition: transform 0.3s ease;">
+                    <i class="fas fa-arrow-up-right-from-square ms-2"></i>
+                </a> </h2>
+        <ul class="list-group list-group-flush border-top-0">
+            <li class="list-group-item bg-transparent px-0 pb-3" style="border-color: #d1d9e6 !important;">
+                <i class="fas fa-award text-accent me-3"></i> <strong>Türkiye Burslari Scholarship (March 2025):</strong> Selected from a competitive pool of 7,104 international applicants worldwide for a fully funded 2-month research internship at Sabancı University, Istanbul, Türkiye.
+            </li>
+            <li class="list-group-item bg-transparent px-0 pb-3" style="border-color: #d1d9e6 !important;">
+                <i class="fas fa-award text-accent me-3"></i> <strong>Best Paper Award:</strong> Received the Best Paper Award (First Author) at the 16th International Conference on Electrical and Electronics Engineering, ELECO 2025, Bursa, Türkiye.
+            </li>
+            <li class="list-group-item bg-transparent px-0 pb-3" style="border-color: #d1d9e6 !important;">
+                <i class="fas fa-award text-accent me-3"></i> <strong>Samsung Fellowship:</strong> Selected among 4,700+ applicants for Cohort 7 of the India Semiconductor Workforce Development Program (ISWDP).
+            </li>
+            <li class="list-group-item bg-transparent px-0 pb-3" style="border-color: #d1d9e6 !important;">
+                <i class="fas fa-award text-accent me-3"></i> <strong>GATE 2025 Qualified:</strong> All India Rank 1780 among 81,475 candidates (Score 565/1000) in Electronics and Communication Engineering.
+            </li>
+            <li class="list-group-item bg-transparent px-0 pb-3" style="border-color: #d1d9e6 !important;">
+                <i class="fas fa-award text-accent me-3"></i> <strong>Academic Excellence:</strong> Ranked 4th in the Electronics and Communication Engineering cohort at Jamia Millia Islamia (based on cumulative GPA).
+            </li>
+            <li class="list-group-item bg-transparent border-0 px-0 pb-0">
+                <i class="fas fa-award text-accent me-3"></i> <strong>Verilog Voyage Contest:</strong> Secured 3rd position in the contest organized by the IEEE JMI CAS chapter.
+            </li>
+        </ul>
+    </section>
+
+    <section id="leadership" class="mb-5">
+        <h2 class="section-title">Extracurricular & Leadership  <a href="https://drive.google.com/drive/folders/1eXmxXUfC_YNgRQwl2_7cl0xaX88wgO6F" target="_blank" class="text-accent text-decoration-none fw-bold d-inline-block mt-2 mb-1" style="transition: transform 0.3s ease;">
+                    <i class="fas fa-arrow-up-right-from-square ms-2"></i>
+                </a> </h2>
+        <div class="card custom-card">
+            <div class="card-body">
+                <ul class="mb-0 text-muted ps-3">
+                    <li class="mb-2">Served as Campus Ambassador for IIT Delhi's <em>Rendezvous</em> and <em>Tryst</em> technical festivals, coordinating outreach and student participation from Jamia.</li>
+                    <li>Served as Operations and Event Team Member at Google Developer Students Clubs (GDSC) and IEEE JMI; organized and promoted technical and professional development events for the student community.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    // CHANGED from "DOMContentLoaded" to "load" to wait for CSS to finish applying first
+    window.addEventListener("load", (event) => {
+        
+        // Create a GSAP timeline with a nice ease
+        const tl = gsap.timeline({ defaults: { ease: "power3.out" } });
+
+        // 1. Animate the subtitle (drops down and fades in)
+        tl.fromTo(".hero-subtitle", 
+            { y: -20, opacity: 0 }, 
+            { y: 0, opacity: 1, duration: 0.8, delay: 0.1 }
+        )
+        
+        // 2. Animate the main title (slides up and fades in)
+        .fromTo(".hero-title", 
+            { y: 40, opacity: 0 },
+            { y: 0, opacity: 1, duration: 1 }, 
+            "-=0.4"
+        )
+        
+        // 3. Animate the description text and location
+        .fromTo([".hero-desc", ".location-text"], 
+            { y: 20, opacity: 0 },
+            { y: 0, opacity: 1, duration: 0.8, stagger: 0.2 }, 
+            "-=0.6"
+        )
+
+        // 4. Animate the Find With Me & Skills sections (labels then buttons)
+        .fromTo(".icon-label", 
+            { x: -20, opacity: 0 },
+            { x: 0, opacity: 1, duration: 0.5, stagger: 0.2 }, 
+            "-=0.4"
+        )
+        // Using fromTo forces GSAP to explicitly set the opacity to 1, completely preventing the "missing" bug
+        .fromTo(".soft-shadow-btn", 
+            { y: 20, opacity: 0 },
+            { y: 0, opacity: 1, duration: 0.6, stagger: 0.1 }, 
+            "-=0.4"
+        )
+
+        // 5. Animate the right-side image (slides in from the right with a subtle scale)
+        .fromTo(".hero-image-wrapper", 
+            { x: 50, scale: 0.95, opacity: 0 },
+            { x: 0, scale: 1, opacity: 1, duration: 1.2, ease: "power2.out" }, 
+            "-=1.5"
+        );
+        
+    });
+</script>
+{% endblock %}
